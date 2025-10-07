@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineNight - Halloween Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Creepster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo">🎃 CineNight</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#terror">Terror Clásico</a>
+      <a href="#cartelera">En Cartelera</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1><span>Halloween Edition</span> 🎬</h1>
+      <p>Descubrí los clásicos del terror y los estrenos más escalofriantes del mes.</p>
+      <a href="#terror" class="btn">Explorar</a>
+    </div>
+  </section>
+
+  <!-- ===== TERROR CLÁSICO (CARRUSEL) ===== -->
+  <section class="terror" id="terror">
+    <h2>👻 Terror Clásico</h2>
+    <p class="sub">Los íconos que definieron el miedo en la pantalla grande</p>
+
+    <div class="carousel-container">
+      <button class="prev">&#10094;</button>
+      <div class="carousel" id="terrorCarousel"></div>
+      <button class="next">&#10095;</button>
+    </div>
+  </section>
+
+ <!-- ===== EN CARTELERA ===== -->
+<section class="cartelera" id="cartelera">
+  <h2>🍿 En Cartelera</h2>
+  <p class="sub">Estrenos de la semana que no te podés perder</p>
+  <div class="peliculas-grid" id="carteleraContainer"></div>
+</section>
+
+
+ <!-- ===== CONTACTO ===== -->
+<section class="contacto" id="contacto">
+  <h2>📩 Contacto</h2>
+  <p>¿Querés recomendarnos una película o colaborar? Escribinos:</p>
+  <form id="contactForm">
+    <input type="text" id="nombre" placeholder="Tu nombre" required>
+    <textarea id="mensaje" placeholder="Tu mensaje..." required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h3>Comentarios:</h3>
+  <div id="comentarios"></div>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 🎃 CineNight - Halloween Edition | Desarrollado por ArriolaCode</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

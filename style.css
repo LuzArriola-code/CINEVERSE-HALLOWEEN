@@ -1,0 +1,351 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0a0a0f;
+  color: #e0e0e0;
+  overflow-x: hidden;
+  font-size: 18px;
+}
+
+/* ===== HEADER ===== */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10, 10, 15, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #b34700;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Creepster', cursive;
+  font-size: 2.6rem;
+  color: #ff6b33;
+  text-shadow: 0 0 15px rgba(255,107,51,0.7);
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffb347;
+  text-shadow: 0 0 6px #ffb347;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #ff6b33;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 0 30px;
+}
+
+.hero-content h1 {
+  font-family: 'Creepster', cursive;
+  font-size: 4rem;
+  color: #ff6b33;
+  text-shadow: 0 0 20px rgba(255,107,51,0.7);
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 25px;
+  font-size: 1.3rem;
+  color: #d0d0d0;
+}
+
+.btn {
+  background: linear-gradient(90deg, #ff6b33, #ff944d);
+  color: #fff;
+  padding: 14px 45px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(255,107,51,0.4);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, #ff944d, #ffb347);
+  color: #000;
+  text-decoration: none;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  padding: 120px 70px;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Creepster', cursive;
+  color: #ff6b33;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.sub {
+  color: #c0c0c0;
+  margin-bottom: 50px;
+  font-size: 1.2rem;
+}
+
+/* ===== CARRUSEL ===== */
+.carousel-container {
+  position: relative;
+  width: 92%;
+  margin: auto;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  gap: 35px;
+  transition: transform 0.5s ease;
+}
+
+.pelicula {
+  flex: 0 0 300px;
+  background: #121010;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pelicula:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255,107,51,0.6);
+}
+
+.pelicula img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 2/3; /* Mantiene proporción */
+}
+
+.pelicula h3 {
+  color: #ffb347;
+  font-size: 1.2rem;
+  margin: 10px 0 5px;
+}
+
+.pelicula p {
+  font-size: 1rem;
+  color: #ccc;
+  padding: 0 10px 15px;
+  line-height: 1.4;
+}
+
+/* ===== FLECHAS ===== */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #ff6b33;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 10px 15px;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.prev:hover, .next:hover {
+  background: #ff6b33;
+  color: #fff;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== CARTELERA ===== */
+.peliculas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.cartelera .pelicula img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
+  aspect-ratio: 2/3;
+}
+
+/* ===== CONTACTO ===== */
+.contacto h2,
+.contacto p {
+  margin-bottom: 25px; 
+}
+
+.contacto form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contacto input, .contacto textarea {
+  background: #121010;
+  border: 1px solid #ff6b33;
+  border-radius: 10px;
+  padding: 12px;
+  color: #fff;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.contacto button {
+  background: #ff6b33;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contacto button:hover {
+  background: #ffb347;
+  color: #000;
+}
+
+/* ===== COMENTARIOS ===== */
+#comentarios {
+  max-width: 500px;
+  margin: 30px auto 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#comentarios p {
+  background: #1a1a1a;
+  border-left: 4px solid #ff6b33;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+  word-wrap: break-word;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0c0c0c;
+  color: #cfcfcf;
+  border-top: 1px solid #b34700;
+  font-size: 1rem;
+}
+
+/* ===== RESPONSIVE ===== */
+/* Tablets grandes */
+@media (max-width: 1024px) {
+  body { font-size: 16px; }
+  h2 { font-size: 2.5rem; }
+  .sub { font-size: 1rem; }
+  .hero-content h1 { font-size: 3rem; }
+  .hero-content p { font-size: 1rem; }
+  .btn { font-size: 1rem; padding: 10px 25px; }
+  section { padding: 80px 25px; }
+  .pelicula { flex: 0 0 250px; }
+}
+
+/* Tablets y móviles medianos */
+@media (max-width: 768px) {
+  header { padding: 15px 20px; }
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 180px;
+    flex-direction: column;
+    background: #0a0a0a;
+    padding: 15px;
+    display: none;
+    gap: 20px;
+  }
+  .nav-links.active { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { height: 60vh; }
+  .hero-content h1 { font-size: 2.5rem; }
+  .hero-content p { font-size: 1rem; }
+  section { padding: 60px 20px; }
+  .pelicula { flex: 0 0 70%; }
+  .contacto form, #comentarios { width: 90%; }
+  .contacto h2 { font-size: 2rem; }
+  .contacto p { font-size: 1rem; }
+  .contacto input, .contacto textarea, .contacto button { font-size: 1rem; padding: 10px; }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  body { font-size: 14px; }
+  h2 { font-size: 1.8rem; }
+  .sub { font-size: 0.95rem; }
+  .hero-content h1 { font-size: 2rem; }
+  .hero-content p { font-size: 0.9rem; }
+  .btn { font-size: 0.9rem; padding: 8px 20px; }
+  section { padding: 40px 15px; }
+  .pelicula { flex: 0 0 95%; }
+  .contacto h2 { font-size: 1.6rem; }
+  .contacto p { font-size: 0.95rem; }
+  .contacto input, .contacto textarea, .contacto button { font-size: 0.95rem; padding: 8px; }
+}
